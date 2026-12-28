@@ -1,96 +1,85 @@
-<h1 align="center">Hi, I'm Tack 👋</h1>
+# Hi, I'm Tack 👋
 
-<p align="center">
-  I build tools for <b>AI image generation</b>, <b>AI coding agents</b>, and <b>creative workflow automation</b>.<br>
-  Mostly things I personally need and can't find elsewhere.
-</p>
+### 🌐 [tackbear.com](https://tackbear.com/)
 
-<p align="center">
-  <a href="mailto:tack1031@gmail.com"><img src="https://img.shields.io/badge/Email-tack1031%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<a href="https://tackbear.com/"><img src="assets/mascot/wolf-idle.webp" align="right" width="300" alt="White wolf ronin playing with a blue spirit flame, animated in Spine"></a>
 
----
+<a href="mailto:tack1031@gmail.com"><img src="https://img.shields.io/badge/Email-tack1031%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
-## ⭐ Latest Project
+My website: AI experiments, game tech art and dev notes (in Chinese).
 
-<p align="center">
-  <a href="https://bladefeast.com/">
-    <img src="assets/dungeon-restaurant/banner.jpg" alt="勇者和他的深夜食堂" width="820">
-  </a>
-</p>
+I make **browser games**, **Spine character animation**, and tools for **AI image generation** and **AI coding agents**.
 
-<h3 align="center">勇者和他的深夜食堂</h3>
+Mostly things I personally need and can't find elsewhere.
 
-<p align="center">
-  <b>Fight through the dungeon, then cook what you hunted.</b><br>
-  An online 2D pixel-art browser game: lead a party of four through the dungeon,<br>
-  then turn the loot into dishes at the restaurant you run back in town.
-</p>
+- 🎮 [Games](#-games) — three to try, two of them right in your browser
+- 🎨 [ComfyUI plugins](#-comfyui-plugins) — custom nodes and tools
+- 🧰 [Other projects](#-other-projects)
 
-<table align="center">
+**About the wolf**
+
+He's my own Spine 2D rig: a 10-second idle loop with a spirit flame that circles his body.
+
+[How I made him](https://tackbear.com/stories/ai-spine-two-character-idle-animation.html) · [Another character you can poke](https://tackcrypto1031.github.io/spine-belly-tap/)
+
+<br clear="both">
+
+## 🎮 Games
+
+<table>
   <tr>
-    <td align="center" width="50%"><img src="assets/dungeon-restaurant/town.webp" alt="Walking through town from the restaurant to the dungeon gate"><br><sub>🏘️ Town — restaurant, blacksmith, dungeon gate</sub></td>
-    <td align="center" width="50%"><img src="assets/dungeon-restaurant/dungeon.webp" alt="Party fighting across platforms until the boss portal opens"><br><sub>⚔️ Grind 300 kills to open the Boss Portal</sub></td>
+    <td width="34%"><a href="https://bladefeast.com/"><img src="assets/games/dungeon-restaurant.webp" width="100%" alt="勇者和他的深夜食堂"></a></td>
+    <td>
+      <b>勇者和他的深夜食堂</b><br>
+      Fight through a pixel-art dungeon with a party of four, then cook what you hunted at your own restaurant.<br><br>
+      <a href="https://bladefeast.com/"><b>▶ Play in browser</b></a>
+    </td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="assets/dungeon-restaurant/boss.webp" alt="Mage finishing the Mushroom King with a fire skill"><br><sub>🍄 Boss fight — take down the Mushroom King</sub></td>
-    <td align="center" width="50%"><img src="assets/dungeon-restaurant/kitchen.webp" alt="Inventory, blacksmith upgrade, cooking and menu screens"><br><sub>🍲 Gear up, cook, and stock the menu</sub></td>
+    <td width="34%"><a href="https://tackcrypto1031.github.io/cockroach-escape/"><img src="assets/games/cockroach-escape.webp" width="100%" alt="蟑螂大逃亡"></a></td>
+    <td>
+      <b>蟑螂大逃亡 · Cockroach Escape</b><br>
+      A first-person 3D reaction game. You're the cockroach: eat the cookies, dodge the slipper. Works on desktop and mobile.<br><br>
+      <a href="https://tackcrypto1031.github.io/cockroach-escape/"><b>▶ Play in browser</b></a> · <a href="https://github.com/tackcrypto1031/cockroach-escape">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="34%"><a href="https://github.com/tackcrypto1031/kaigong-agent"><img src="assets/games/kaigong-agent.webp" width="100%" alt="開工吧！社畜人生！"></a></td>
+    <td>
+      <b>開工吧！社畜人生！ · Kaigong Agent</b><br>
+      A city-builder that runs your AI coding agents: each building is a project, each worker is an agent. Windows and macOS.<br><br>
+      <a href="https://github.com/tackcrypto1031/kaigong-agent/releases/latest"><b>⬇ Download</b></a> · <a href="https://github.com/tackcrypto1031/kaigong-agent">About</a>
+    </td>
   </tr>
 </table>
 
-- 🗺️ **Side-scrolling dungeon maps** — multi-layer platforms, endless mob refills, a world map that clears its fog as you explore
-- 🛡️ **Party of four** — swordsman, knight, cleric and mage; control one, AI teammates follow and fight
-- 👹 **Timed boss runs** — 30-minute boss maps with server-side clear settlement and loot
-- 🍳 **Your own restaurant** — cook dungeon materials into dishes, place furniture, serve customers for gold
-- 📤 **Dispatch** — send the party out while you're away and collect the haul later
-- ⚙️ **Stack** — Phaser 4 + TypeScript + Vite, Cloudflare Workers + D1, Better Auth
+## 🎨 ComfyUI Plugins
 
-<p align="center">
-  <a href="https://bladefeast.com/"><b>🎮 Play at bladefeast.com</b></a>
-</p>
+**Custom nodes**
 
-<details>
-<summary>Previous project: 🏝️ <b>開工吧！社畜人生！ Kaigong Agent</b></summary>
-<br>
-<p align="center">
-  <a href="https://github.com/tackcrypto1031/kaigong-agent">
-    <img src="https://raw.githubusercontent.com/tackcrypto1031/kaigong-agent/main/images/logo.png" alt="開工吧！社畜人生！ Kaigong Agent" width="420">
-  </a>
-</p>
-<p align="center">
-  A Windows / macOS desktop app that manages your AI coding agents like a city-building game.<br>
-  <a href="https://github.com/tackcrypto1031/kaigong-agent">Repository</a> · <a href="https://github.com/tackcrypto1031/kaigong-agent/releases/latest">Download</a>
-</p>
-</details>
-
----
-
-## 🎨 ComfyUI Tools
-
-| Project | Description |
+| Project | What it does |
 | --- | --- |
-| 🛠️ [**tk_comfyui_start_tool**](https://github.com/tackcrypto1031/tk_comfyui_start_tool) | Manage multiple isolated ComfyUI installs with their own plugins, Python and CUDA — plus conflict analysis and snapshot rollback |
-| 🖥️ [**comfyui_monitor-to-notion**](https://github.com/tackcrypto1031/comfyui_monitor-to-notion) | Monitor multiple ComfyUI instances in real time and sync their status to Notion |
-| 🍌 [**tk_comfyui_tool**](https://github.com/tackcrypto1031/tk_comfyui_tool) | Wrap complex node graphs into clean, user-friendly modal interfaces |
+| ✂️&nbsp;[**tk_seethrough**](https://github.com/tackcrypto1031/tk_seethrough) | Split a character into layers with AI, then export to PSD or Spine 2D |
+| 📖&nbsp;[**tk_comfyui_comic_tool**](https://github.com/tackcrypto1031/tk_comfyui_comic_tool) | Generate comic panels in batch from a JSON script and compose them into pages |
+| 🔍&nbsp;[**tk_comfyui_imageVL**](https://github.com/tackcrypto1031/tk_comfyui_imageVL) | Caption and process images in batch with Qwen-VL |
+| 💡&nbsp;[**tk_comfyui_view_and_light**](https://github.com/tackcrypto1031/tk_comfyui_view_and_light) | Set camera angle and lighting in a 3D widget and get the prompt |
+| 📐&nbsp;[**tk_comfyui_SimpleSize**](https://github.com/tackcrypto1031/tk_comfyui_SimpleSize) | Pick the right resolution for each model, with latent output |
+| 🎭&nbsp;[**tk_comfyui_img2mask**](https://github.com/tackcrypto1031/tk_comfyui_img2mask) | Turn the alpha channel of an RGBA image into a mask |
 
-## 🧩 ComfyUI Custom Nodes
+**Tools around ComfyUI**
 
-| Project | Description |
+| Project | What it does |
 | --- | --- |
-| ✂️ [**tk_seethrough**](https://github.com/tackcrypto1031/tk_seethrough) | AI character layer separation with auto-fill, PSD export and Spine 2D export |
-| 🔍 [**tk_comfyui_imageVL**](https://github.com/tackcrypto1031/tk_comfyui_imageVL) | Batch image processing and VLM interrogation with Qwen-VL |
-| 💡 [**tk_comfyui_view_and_light**](https://github.com/tackcrypto1031/tk_comfyui_view_and_light) | Interactive 3D camera and lighting widget that auto-generates prompts |
-| 📐 [**tk_comfyui_SimpleSize**](https://github.com/tackcrypto1031/tk_comfyui_SimpleSize) | Model-aware resolution presets with built-in latent output |
-| 🎭 [**tk_comfyui_img2mask**](https://github.com/tackcrypto1031/tk_comfyui_img2mask) | Extract the alpha channel of RGBA images as masks |
+| 🛠️&nbsp;[**tk_comfyui_start_tool**](https://github.com/tackcrypto1031/tk_comfyui_start_tool) | Run several isolated ComfyUI installs, with conflict analysis and snapshot rollback |
+| 🍌&nbsp;[**tk_comfyui_tool**](https://github.com/tackcrypto1031/tk_comfyui_tool) | Wrap complex node graphs in a clean, simple interface |
+| 🖥️&nbsp;[**comfyui_monitor-to-notion**](https://github.com/tackcrypto1031/comfyui_monitor-to-notion) | Watch multiple ComfyUI machines and sync their status to Notion |
 
 ## 🧰 Other Projects
 
-| Project | Description |
-| --- | --- |
-| 📡 [**local2other**](https://github.com/tackcrypto1031/local2other) | Electron SSH/SCP tool for sending local files to multiple hosts at once |
-| 🃏 [**FF14_cardpvp**](https://github.com/tackcrypto1031/FF14_cardpvp) | FF14 Triple Triad simulator and solver with Minimax AI |
+- 📡 [**local2other**](https://github.com/tackcrypto1031/local2other) — send local files to several machines at once over SSH
+- 🃏 [**FF14_cardpvp**](https://github.com/tackcrypto1031/FF14_cardpvp) — FF14 Triple Triad simulator and solver
 
----
+<br>
 
 <p align="center">
   <picture>
